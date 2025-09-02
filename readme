@@ -2,7 +2,7 @@
 
 ##Descripción
 
-Este proyecto es una calculadora de propinas desarrollada en JavaScript como parte del Laboratorio 8 de Fundamentos de Programación en JavaScript. La aplicación permite a los usuarios calcular automáticamente la propina basada en el monto de la cuenta, utilizando un porcentaje fijo del 15%.
+Calculadora de propinas donde se permite a los usuarios calcular automáticamente la propina basada en el monto de la cuenta, utilizando un porcentaje fijo del 15%.
 
 ##Características
 
@@ -52,17 +52,15 @@ Total a pagar: $57.50
 calculateTip(billAmount, tipPercentage): Calcula la propina basada en el monto y porcentaje
 getUserInput(): Obtiene la entrada del usuario de forma asíncrona
 main(): Función principal que coordina el flujo del programa
+
 ###Validaciones implementadas
 
 Verificación de tipos de datos (números)
 Validación de valores positivos
 Manejo de entradas inválidas
-##Tecnologías Utilizadas
 
-JavaScript (Node.js): Lenguaje de programación principal
-Readline: Módulo de Node.js para entrada/salida interactiva
-Async/Await: Para manejo asíncrono de entrada del usuario
-##Requisitos del Sistema
+
+##Requisitos del Sistema.
 
 Node.js (versión 12 o superior)
 Terminal o línea de comandos
@@ -77,6 +75,7 @@ Solución: Asegúrate de ingresar solo números (ej: 25.50)
 
 Causa: Ingresaste un número negativo o cero
 Solución: Ingresa un monto mayor a 0
+
 ##Aprendizajes del Proyecto
 
 Este proyecto demuestra conceptos fundamentales de JavaScript:
@@ -85,11 +84,4 @@ Funciones: Creación y uso de funciones reutilizables
 Validación de datos: Verificación de tipos y rangos de valores
 Programación asíncrona: Uso de Promises y async/await
 Manejo de errores: Try-catch y validaciones
-Interfaz de usuario: Interacción con el usuario a través de la consola
-##Autor
-
-Desarrollado como parte del curso de Fundamentos de Programación en JavaScript.
-
-##Licencia
-
-Este proyecto es de uso educativo y está disponible bajo la licencia MIT.
+Interfaz de usuario: Interacción con el usuario a través de la consola.
