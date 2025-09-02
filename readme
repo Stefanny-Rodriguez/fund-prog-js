@@ -1,0 +1,95 @@
+#Calculadora de Propinas - Lab 8
+
+##Descripción
+
+Este proyecto es una calculadora de propinas desarrollada en JavaScript como parte del Laboratorio 8 de Fundamentos de Programación en JavaScript. La aplicación permite a los usuarios calcular automáticamente la propina basada en el monto de la cuenta, utilizando un porcentaje fijo del 15%.
+
+##Características
+
+Cálculo automático de propinas: Calcula la propina basada en un porcentaje fijo del 15%
+Validación de entrada: Verifica que los datos ingresados sean números válidos y positivos
+Interfaz de línea de comandos: Interfaz simple y fácil de usar
+Manejo de errores: Gestión robusta de errores para entradas inválidas
+Resultados detallados: Muestra el desglose completo del cálculo
+##Instalación
+
+Clona el repositorio:
+
+git clone [URL-del-repositorio]
+cd fund-prog-js
+Verifica que tienes Node.js instalado:
+
+node --version
+Si no tienes Node.js instalado, descárgalo desde nodejs.org
+
+##Uso
+
+###Ejecutar la aplicación
+
+node index.js
+###Flujo de uso
+
+Ejecuta el programa con node index.js
+Ingresa el monto de la cuenta cuando se te solicite
+El programa calculará automáticamente:
+La propina (15% del monto)
+El total a pagar (cuenta + propina)
+Los resultados se mostrarán en pantalla
+###Ejemplo de uso
+
+=== Calculadora de Propinas ===
+Ingrese el monto de la cuenta: $50.00
+
+=== Resultado ===
+Monto de la cuenta: $50.00
+Porcentaje de propina: 15%
+Propina a pagar: $7.50
+Total a pagar: $57.50
+##Estructura del Código
+
+###Funciones principales
+
+calculateTip(billAmount, tipPercentage): Calcula la propina basada en el monto y porcentaje
+getUserInput(): Obtiene la entrada del usuario de forma asíncrona
+main(): Función principal que coordina el flujo del programa
+###Validaciones implementadas
+
+Verificación de tipos de datos (números)
+Validación de valores positivos
+Manejo de entradas inválidas
+##Tecnologías Utilizadas
+
+JavaScript (Node.js): Lenguaje de programación principal
+Readline: Módulo de Node.js para entrada/salida interactiva
+Async/Await: Para manejo asíncrono de entrada del usuario
+##Requisitos del Sistema
+
+Node.js (versión 12 o superior)
+Terminal o línea de comandos
+Sistema operativo: Windows, macOS, o Linux
+##Solución de Problemas
+
+###Error común: "Los valores deben ser números"
+
+Causa: Ingresaste texto en lugar de un número
+Solución: Asegúrate de ingresar solo números (ej: 25.50)
+###Error común: "Los valores deben ser positivos"
+
+Causa: Ingresaste un número negativo o cero
+Solución: Ingresa un monto mayor a 0
+##Aprendizajes del Proyecto
+
+Este proyecto demuestra conceptos fundamentales de JavaScript:
+
+Funciones: Creación y uso de funciones reutilizables
+Validación de datos: Verificación de tipos y rangos de valores
+Programación asíncrona: Uso de Promises y async/await
+Manejo de errores: Try-catch y validaciones
+Interfaz de usuario: Interacción con el usuario a través de la consola
+##Autor
+
+Desarrollado como parte del curso de Fundamentos de Programación en JavaScript.
+
+##Licencia
+
+Este proyecto es de uso educativo y está disponible bajo la licencia MIT.
